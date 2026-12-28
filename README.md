@@ -31,6 +31,7 @@ If the pair comes from a parent resonance `X -> mu+ mu-`, energy-momentum conser
 Five peaks are reconstructed from the fitted spectra:
 
 | Peak | Fitted mass (GeV) | Sigma (GeV) | Reference | Deviation |
+|---|---:|---:|---|---:|
 | 1 | 3.0922 | 0.0348 | J/psi (3.0969) | -0.15% |
 | 2 | 3.6839 | 0.0300 | psi(2S) (3.6861) | -0.06% |
 | 3 | 9.4491 | 0.0775 | Upsilon(1S) (9.4603) | -0.12% |
